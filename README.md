@@ -3,7 +3,7 @@ Hi 👋, I'm Muzaina Iqbal
 </h1>
 <br>
 <h3 align="center">
-Founder of 4x-Vision | Front-End Web Developer | Building Premium Modern Websites
+Grafic Designer | Front-End Web Developer | Building Premium Modern Websites
 </h3>
 <p align="center">
   <img src="https://readme-typing-svg.demolab.com?font=Poppins&weight=700&size=26&duration=3500&pause=1000&color=58A6FF&center=true&vCenter=true&width=700&lines=Hi%2C+I'm+Muzaina+Iqbal+%7C+Modern+Web+Developer" />
@@ -17,7 +17,7 @@ Founder of 4x-Vision | Front-End Web Developer | Building Premium Modern Website
 
 # 🚀 About Me
 
-I'm a passionate Full Stack Web Developer from Pakistan, dedicated to crafting seamless digital experiences.<br>
+I'm a passionate Frontend Web Developer and Grafic Designer from Pakistan, dedicated to crafting seamless digital experiences.<br>
 With a strong foundation in modern web technologies, I transform ideas into reality through clean code and innovative solutions.<br>
 
 ✨ Passionate Front-End Web Developer from Pakistan. <br>
@@ -26,6 +26,7 @@ With a strong foundation in modern web technologies, I transform ideas into real
 💡 Specializing in responsive design and interactive user interfaces<br>
 🎯 Goal: Contributing to impactful open-source projects<br>
 ⚡ Fun fact: I combine style with code to create unique experiences<br>
+
 
 
 ---
