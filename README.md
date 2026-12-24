@@ -76,22 +76,6 @@ With a strong foundation in modern web technologies, I transform ideas into real
 
 ---
 
-# 📈 Contribution Graph
-
-<p align="center">
-
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=muzainaiqbal107-hash&theme=tokyo-night"/>
-
-</p>
----
-
-## Personal Portfolio
-https://muzainaiqbal107-hash.github.io/my-portfolio/  
-<br>
-Description: My portfolio website showcasing my skills, projects, and experience as a Full Stack Web Developer.
-
----
-
 # 💜 Quote
 
  *"Success comes from consistency, creativity, and continuous learning."*
