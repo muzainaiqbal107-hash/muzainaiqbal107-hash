@@ -78,24 +78,18 @@ With a strong foundation in modern web technologies, I transform ideas into real
 
 # 💜 Quote
 
- *"Success comes from consistency, creativity, and continuous learning."*
+ "Success comes from consistency, creativity, and continuous learning."
 
 ---
 
 <h3 align="center">
-⭐ ✨ Final Note! ⭐
+⭐  Final Note! ⭐
 </h3>
 <h2>
   Thank you for visiting my GitHub! ⭐
 </h2>
 
 <p>
-  I’m always open to **collaborations, freelance projects, and networking**. Feel free to reach out via **Email or LinkedIn**.
+  I’m always open to "collaborations, freelance projects, and networking." Feel free to reach out via "Email or LinkedIn".
 "Code is like humor. When you have to explain it, it’s bad." – Cory House
 </p>
-
----
-
- ## 🚀 Let's build something amazing together! Contact Me↓
-
- https://docs.google.com/forms/d/e/1FAIpQLSdHaV7SlT8Oy2M4lpOPSiGhE7c0Wua-xMnsjX7_uHkpaZEd-Q/viewform
